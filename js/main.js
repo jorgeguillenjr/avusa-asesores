@@ -4,6 +4,7 @@ import { setupTestimonials } from './modules/testimonials.js';
 import { setupFaq } from './modules/faq.js';
 import { setupForm } from './modules/form.js';
 import { setupScrollTop } from './modules/scrollTop.js';
+import { setupSnow } from './modules/snow.js';
 import { setupDisclaimer } from './modules/disclaimer.js';
 import { setupPrivacyModal, setupServiceModal, setupLegalNoticeModal, setupDiscountPolicyModal } from './modules/modals.js';
 
@@ -26,6 +27,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Setup back to top button
   setupScrollTop();
+
+  // Setup falling snow effect on hero
+  setupSnow();
 
   // Setup disclaimer modal
   setupDisclaimer();

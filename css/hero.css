@@ -16,6 +16,44 @@
   text-align: center;
 }
 
+.snow-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.snowflake {
+  position: absolute;
+  top: -12px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.95);
+  filter: blur(0.5px);
+  animation-name: snow-fall, snow-sway;
+  animation-timing-function: linear, ease-in-out;
+  animation-iteration-count: infinite, infinite;
+  will-change: transform;
+}
+
+@keyframes snow-fall {
+  to {
+    transform: translateY(110vh) translateX(var(--snow-drift, 0px));
+  }
+}
+
+@keyframes snow-sway {
+  0%, 100% {
+    margin-left: -20px;
+  }
+  50% {
+    margin-left: 20px;
+  }
+}
+
 .hero-content {
   max-width: 800px;
   padding: 0 24px;
